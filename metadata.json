@@ -1,0 +1,6 @@
+{
+  "name": "آرشیو من",
+  "description": "سیستم جامع مدیریت و بایگانی اطلاعات شخصی و کسب‌وکار به صورت کاملاً آفلاین با دسته‌بندی نامحدود، فیلدهای پویا، مدیریت مالی و پشتیبان‌گیری کامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
