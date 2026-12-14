@@ -30,8 +30,8 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Run unit tests
-       continue-on-error: true
-       run: ./gradlew :app:testDebugUnitTest
+        continue-on-error: true
+        run: ./gradlew :app:testDebugUnitTest
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug
